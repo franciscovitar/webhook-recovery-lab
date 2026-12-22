@@ -615,7 +615,8 @@ td small {
   display: block;
   margin-top: 3px;
   color: #9aa5af;
-  font: 0.75rem 'SFMono-Regular',
+  font:
+    0.75rem 'SFMono-Regular',
     Consolas,
     monospace;
 }
@@ -636,7 +637,8 @@ td small {
   border-radius: 4px;
   background: #f2f5f7;
   color: #637487;
-  font: 0.75rem 'SFMono-Regular',
+  font:
+    0.75rem 'SFMono-Regular',
     Consolas,
     monospace;
 }
@@ -1080,7 +1082,8 @@ td small {
   border-radius: 9px;
   background: #eef2f5;
   color: #718092;
-  font: 0.75rem 'DM Sans',
+  font:
+    0.75rem 'DM Sans',
     sans-serif;
 }
 .muted {
@@ -1402,13 +1405,17 @@ td small {
 body {
   background: var(--canvas);
 }
-h1, h2, h3, .brand, .stat-card > strong {
+h1,
+h2,
+h3,
+.brand,
+.stat-card > strong {
   font-family: inherit;
 }
 h1 {
   font-size: clamp(1.65rem, 1.3rem + 1vw, 2.1rem);
   line-height: 1.2;
-  letter-spacing: -.035em;
+  letter-spacing: -0.035em;
 }
 .sidebar {
   width: var(--sidebar-width);
@@ -1422,7 +1429,8 @@ h1 {
 .brand {
   font-size: 0.95rem;
 }
-.brand small, .nav-label {
+.brand small,
+.nav-label {
   color: #9cabb9;
   font-size: 0.7rem;
 }
@@ -1433,7 +1441,8 @@ h1 {
 .sandbox-card strong {
   font-size: 0.875rem;
 }
-.sandbox-card small, .case-link {
+.sandbox-card small,
+.case-link {
   font-size: 0.8125rem;
 }
 .case-link {
@@ -1444,7 +1453,8 @@ h1 {
   height: 68px;
   padding-inline: clamp(18px, 3vw, 42px);
 }
-.breadcrumbs, .environment {
+.breadcrumbs,
+.environment {
   color: var(--muted);
 }
 .content {
@@ -1471,7 +1481,8 @@ h1 {
 .button-quiet {
   min-height: 44px;
 }
-.panel, .stat-card {
+.panel,
+.stat-card {
   border-color: var(--border);
   border-radius: var(--radius-panel);
   box-shadow: 0 2px 7px #14233508;
@@ -1489,7 +1500,20 @@ h1 {
   font-weight: 750;
   font-variant-numeric: tabular-nums;
 }
-.stat-top, .stat-card > small, .panel-heading p, .secure-note, .optional, .empty-state p, .recovery-meta, .endpoint-info > p, .endpoint-detail span, .activity-copy small, .activity-row time, .page-footer, .muted, .attempt-list li small {
+.stat-top,
+.stat-card > small,
+.panel-heading p,
+.secure-note,
+.optional,
+.empty-state p,
+.recovery-meta,
+.endpoint-info > p,
+.endpoint-detail span,
+.activity-copy small,
+.activity-row time,
+.page-footer,
+.muted,
+.attempt-list li small {
   color: var(--muted);
 }
 .stat-top {
@@ -1514,7 +1538,7 @@ h1 {
   color: #142f38;
   font-size: 1.4rem;
   line-height: 1.25;
-  letter-spacing: -.025em;
+  letter-spacing: -0.025em;
 }
 .intro-copy p {
   margin: 0;
@@ -1545,7 +1569,8 @@ h1 {
   color: #125d4d;
   font-weight: 700;
 }
-.workflow strong, .workflow small {
+.workflow strong,
+.workflow small {
   display: block;
 }
 .workflow strong {
@@ -1556,7 +1581,8 @@ h1 {
   color: #435e69;
   font-size: 0.8125rem;
 }
-.panel-heading h2, .endpoint-title h2 {
+.panel-heading h2,
+.endpoint-title h2 {
   font-size: 1.125rem;
 }
 .panel-heading p {
@@ -1573,12 +1599,18 @@ h1 {
 .field {
   font-size: 0.875rem;
 }
-.field input, .field select, .search-box input, .filter-select select, .date-filter input {
+.field input,
+.field select,
+.search-box input,
+.filter-select select,
+.date-filter input {
   min-height: 44px;
   font-size: 0.9375rem;
   border-color: #cbd6e0;
 }
-.field input::placeholder, .field textarea::placeholder, .search-box input::placeholder {
+.field input::placeholder,
+.field textarea::placeholder,
+.search-box input::placeholder {
   color: #63758a;
 }
 .field textarea {
@@ -1632,9 +1664,12 @@ tbody tr:hover {
 .row-link:hover {
   text-decoration: underline;
 }
-td small, .order-reference {
+td small,
+.order-reference {
   color: #526477;
-  font: 0.75rem/1.5 system-ui, sans-serif;
+  font:
+    0.75rem/1.5 system-ui,
+    sans-serif;
   overflow-wrap: anywhere;
 }
 .order-reference {
@@ -1642,7 +1677,9 @@ td small, .order-reference {
 }
 .event-type {
   color: #3d5268;
-  font: 0.8125rem/1.5 system-ui, sans-serif;
+  font:
+    0.8125rem/1.5 system-ui,
+    sans-serif;
   white-space: normal;
 }
 .badge {
@@ -1708,7 +1745,8 @@ td small, .order-reference {
 .activity-copy strong {
   font-size: 0.9375rem;
 }
-.activity-copy small, .activity-row time {
+.activity-copy small,
+.activity-row time {
   font-size: 0.8125rem;
 }
 .activity-symbol {
@@ -1748,7 +1786,8 @@ td small, .order-reference {
 .detail-block h3 {
   font-size: 0.9375rem;
 }
-.detail-block pre, .copy-code {
+.detail-block pre,
+.copy-code {
   font-size: 0.8125rem;
 }
 .technical-details summary {
@@ -1768,11 +1807,17 @@ td small, .order-reference {
 .attempt-list li small {
   font-size: 0.8125rem;
 }
-button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
   outline: 3px solid #17836c;
   outline-offset: 3px;
 }
-.sidebar button:focus-visible, .sidebar a:focus-visible {
+.sidebar button:focus-visible,
+.sidebar a:focus-visible {
   outline-color: #7be4c2;
 }
 @media (max-width: 1180px) {
@@ -1901,7 +1946,9 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
