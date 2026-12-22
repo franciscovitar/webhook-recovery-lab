@@ -413,7 +413,9 @@ function App() {
   if (session === 'ready' && !dataLoaded && error)
     return (
       <main className="center-state">
-        <div className="state-mark" aria-hidden="true">!</div>
+        <div className="state-mark" aria-hidden="true">
+          !
+        </div>
         <h1>No pudimos cargar los datos</h1>
         <p role="alert">{userFacingError(error)}</p>
         <button className="button button-primary" onClick={() => void refresh()}>
@@ -454,7 +456,9 @@ function App() {
           onClick={() => setTab('Overview')}
           aria-label="Inicio de Webhook Recovery Lab"
         >
-          <span className="brand-mark" aria-hidden="true">↗</span>
+          <span className="brand-mark" aria-hidden="true">
+            ↗
+          </span>
           <span>
             Webhook<span className="brand-light"> Recovery</span>
             <small>GESTIÓN DE ENTREGAS</small>
@@ -540,7 +544,8 @@ function App() {
           )}
           {pollingPaused && (
             <p className="polling-note" role="status">
-              La actualización automática se pausó después de cinco minutos. Usá Actualizar para consultar el estado.
+              La actualización automática se pausó después de cinco minutos. Usá Actualizar para consultar el
+              estado.
             </p>
           )}
           {tab === 'Overview' && (
@@ -549,7 +554,10 @@ function App() {
                 <div>
                   <div className="eyebrow">CENTRO DE OPERACIONES</div>
                   <h1>Resumen de entregas</h1>
-                  <p>Supervisá los eventos de tus pedidos, detectá fallos y recuperá entregas desde un mismo lugar.</p>
+                  <p>
+                    Supervisá los eventos de tus pedidos, detectá fallos y recuperá entregas desde un mismo
+                    lugar.
+                  </p>
                 </div>
                 <button className="button button-primary" onClick={openSendForm}>
                   <span>＋</span> Crear evento de prueba
@@ -560,8 +568,8 @@ function App() {
                   <div className="eyebrow">TU ESPACIO DE PRUEBA</div>
                   <h2>De un pedido a una entrega confiable</h2>
                   <p>
-                    Un webhook es un aviso automático entre sistemas. Probá cómo se recibe, se
-                    entrega y se recupera si algo falla, sin usar pedidos reales.
+                    Un webhook es un aviso automático entre sistemas. Probá cómo se recibe, se entrega y se
+                    recupera si algo falla, sin usar pedidos reales.
                   </p>
                 </div>
                 <ol className="workflow">
@@ -604,14 +612,21 @@ function App() {
                   icon="◷"
                   tone="amber"
                 />
-                <Stat label="Fallidos" value={counts.failed} foot="Requieren recuperación" icon="!" tone="red" />
+                <Stat
+                  label="Fallidos"
+                  value={counts.failed}
+                  foot="Requieren recuperación"
+                  icon="!"
+                  tone="red"
+                />
               </section>
               <section className="panel send-panel" id="send-event">
                 <div className="panel-heading">
                   <div>
                     <h2>Crear un pedido de prueba</h2>
                     <p>
-                      Generá un aviso de pedido nuevo. El sistema lo verifica, guarda y entrega al receptor de prueba.
+                      Generá un aviso de pedido nuevo. El sistema lo verifica, guarda y entrega al receptor de
+                      prueba.
                     </p>
                   </div>
                   <span className="pill">PRUEBA CONTROLADA</span>
@@ -655,7 +670,8 @@ function App() {
                     : 'El receptor rechazará este evento de forma controlada. Después podrás restaurarlo y reenviarlo en Recuperación.'}
                 </p>
                 <div className="secure-note">
-                  <span aria-hidden="true">◇</span> Solo datos ficticios · Verificación de firma HMAC · Sin destinos externos
+                  <span aria-hidden="true">◇</span> Solo datos ficticios · Verificación de firma HMAC · Sin
+                  destinos externos
                 </div>
               </section>
               <EventTable
@@ -675,7 +691,8 @@ function App() {
                   <div className="eyebrow">REGISTRO DE ENTRADA</div>
                   <h1>Eventos</h1>
                   <p>
-                    Cada evento es un aviso recibido por el sistema. Consultá su contenido y el estado de entrega.
+                    Cada evento es un aviso recibido por el sistema. Consultá su contenido y el estado de
+                    entrega.
                   </p>
                 </div>
                 <button className="button button-primary" onClick={openSendForm}>
@@ -784,7 +801,9 @@ function App() {
                 <div>
                   <div className="eyebrow">SEGUIMIENTO</div>
                   <h1>Entregas</h1>
-                  <p>Seguí el envío de cada aviso al receptor. Abrí un pedido para revisar todos sus intentos.</p>
+                  <p>
+                    Seguí el envío de cada aviso al receptor. Abrí un pedido para revisar todos sus intentos.
+                  </p>
                 </div>
               </div>
               <DeliveryTable deliveries={deliveries} onOpen={openDetail} />
@@ -802,7 +821,10 @@ function App() {
               </div>
               <div className="section-guide">
                 <strong>¿Cómo se recupera una entrega?</strong>
-                <p>Elegí una entrega fallida, indicá el motivo y restaurá el receptor antes de reenviar. El sistema conserva los intentos anteriores.</p>
+                <p>
+                  Elegí una entrega fallida, indicá el motivo y restaurá el receptor antes de reenviar. El
+                  sistema conserva los intentos anteriores.
+                </p>
                 <button
                   className="text-button"
                   onClick={() => {
@@ -879,7 +901,8 @@ function App() {
                   <div className="eyebrow">DESTINO DE LOS EVENTOS</div>
                   <h1>Receptor</h1>
                   <p>
-                    El receptor recibe los avisos de pedidos. En esta demo el destino es interno y no se puede cambiar.
+                    El receptor recibe los avisos de pedidos. En esta demo el destino es interno y no se puede
+                    cambiar.
                   </p>
                 </div>
                 <button className="button button-primary" onClick={openSendForm}>
@@ -905,7 +928,9 @@ function App() {
                   <p>Servicio interno que recibe los eventos enviados por el sistema.</p>
                   <div className="endpoint-detail">
                     <span>Evento admitido</span>
-                    <span>Pedido creado <code>(order.created)</code></span>
+                    <span>
+                      Pedido creado <code>(order.created)</code>
+                    </span>
                     <span>Comunicación</span>
                     <code>HTTP · ruta fija</code>
                   </div>
@@ -1001,7 +1026,9 @@ function Stat({
     <article className="stat-card">
       <div className="stat-top">
         <span>{label}</span>
-        <span className={`stat-icon ${tone}`} aria-hidden="true">{icon}</span>
+        <span className={`stat-icon ${tone}`} aria-hidden="true">
+          {icon}
+        </span>
       </div>
       <strong>{value.toLocaleString('es-AR')}</strong>
       <small>{foot}</small>
@@ -1133,9 +1160,7 @@ function DeliveryTable({
                       : delivery.status === 'PENDING'
                         ? dateTime(delivery.next_attempt_at)
                         : 'Todavía sin intentos'}
-                    {delivery.latest_error_class && (
-                      <small>{errorLabel(delivery.latest_error_class)}</small>
-                    )}
+                    {delivery.latest_error_class && <small>{errorLabel(delivery.latest_error_class)}</small>}
                   </td>
                   <td data-label="Intentos">{delivery.total_attempts}</td>
                 </tr>
@@ -1238,8 +1263,16 @@ function EventDialog({
         <p className="scenario-hint">
           Comprobá que enviar los mismos datos no genere otra entrega. El sistema detecta duplicados.
         </p>
-        {notice && <p className="notice notice-success" role="status">{notice}</p>}
-        {error && <p className="notice notice-error" role="alert">{userFacingError(error)}</p>}
+        {notice && (
+          <p className="notice notice-success" role="status">
+            {notice}
+          </p>
+        )}
+        {error && (
+          <p className="notice notice-error" role="alert">
+            {userFacingError(error)}
+          </p>
+        )}
         <details className="detail-block technical-details">
           <summary>Datos técnicos e identificadores</summary>
           <h3>Identificador del evento</h3>

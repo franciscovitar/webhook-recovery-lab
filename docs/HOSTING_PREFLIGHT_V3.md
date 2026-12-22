@@ -19,12 +19,14 @@ Purpose: record the live infrastructure gate for the already-complete local V3 i
 - No Render resources or settings were changed; no deploy was triggered. Additional spend incurred in this preflight: **US$0**. Actual account invoice / payment exposure was not visible and is not claimed as verified.
 
 Current official constraints:
+
 - Render Free includes 750 shared instance hours per workspace per calendar month. Free web services sleep after 15 minutes without inbound traffic and typically take about one minute to wake.
 - Outbound bandwidth and build pipeline minutes are shared workspace allowances. If exceeded, charges may apply when a payment method exists; without one, services may be suspended or new builds disabled.
 - Render Free services may be suspended for unusually high service-initiated public traffic, including external database access. The amount of account headroom and the consequence for the existing Library Network services cannot be assessed without the dashboard usage and billing controls.
 - Free web services do not offer SSH or one-off jobs, so a migration would need an explicitly verified external/local migration path.
 
 Sources (official, checked 2026-11-24):
+
 - https://render.com/docs/free
 - https://render.com/docs/faq
 
@@ -38,6 +40,7 @@ Sources (official, checked 2026-11-24):
 - Migration execution is **not yet verified as free**. No migration was run and no network allowlist was changed.
 
 Sources (official, checked 2026-11-24):
+
 - https://aiven.io/docs/products/postgresql/concepts/pg-free-tier
 - https://aiven.io/docs/products/postgresql/reference/pg-connection-limits
 - https://aiven.io/docs/products/postgresql/howto/create-database
@@ -51,6 +54,7 @@ Sources (official, checked 2026-11-24):
 - Neon does not solve Render workspace quota/billing uncertainty, and the deployment architecture would still need a secure same-origin Render service and verified database credentials.
 
 Sources (official, checked 2026-11-24):
+
 - https://neon.com/blog/neon-free-plan-1-gb-per-project
 
 ## Requested checks to unblock
